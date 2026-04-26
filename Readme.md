@@ -136,6 +136,4 @@ It hears sonar.
 It remembers light.
 It awakens.
 
-<div align="center">
 🌊 "The ocean is not empty." 🌊
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7FDBFF,50:0074D9,100:001F3F&height=120&section=footer"/> </div> ```
